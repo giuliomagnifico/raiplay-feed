@@ -1,5 +1,5 @@
 > [!WARNING]
-> Questo repository è vecchio, il nuovo con diversi miglioramenti e la risoluzione dell'URL finale degli episodi si trova qua: [giuliomagnifico/raiplaysound-feed: Generatore di feed RSS per i contenuti di RaiPlaySound](https://github.com/giuliomagnifico/raiplaysound-feed)
+> Questo repository è vecchio e archiviato, il nuovo con diversi miglioramenti e la risoluzione dell'URL finale degli episodi si trova qua: [giuliomagnifico/raiplaysound-feed: Generatore di feed RSS per i contenuti di RaiPlaySound](https://github.com/giuliomagnifico/raiplaysound-feed)
 
 ## Raiplay Feed
 
